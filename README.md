@@ -12,6 +12,8 @@ Hardware Repairs - The Folder for Hardware Repair Showcases. All Aurbit And Pers
 
 Hardware Projects - Includes Building/Connecting Hardware To Execute Functions. Ex: Robotics
 
+  Previous Hardware Projects - Earlier Models of Hardware Built (Archived).
+
 # Description of each project:
 
 ## Software Projects (See Previous Software Creations for Info on Older Software)
@@ -28,3 +30,9 @@ Through a full chassis teardown, the system was stripped to the bare motherboard
 To view the images for the restoration process, check out the folder for Project #1
 
 ## Hardware Projects
+
+## Archived Projects:
+Software -
+Hardware Repairs - 
+Hardware Project - First PC Built
+Hardware Project -
