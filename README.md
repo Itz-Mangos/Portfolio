@@ -32,7 +32,7 @@ To view the images for the restoration process, check out the folder for Project
 ## Hardware Projects
 
 ## Archived Projects:
-Software -
-Hardware Repairs - 
-Hardware Project - First PC Built
-Hardware Project -
+* **Software** -
+* **Hardware Repairs** - 
+* **Hardware Project** - First PC Built
+* **Hardware Project** -
