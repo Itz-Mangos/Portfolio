@@ -22,6 +22,8 @@ These do not include the previous archived projects, only recent ones.
 Using logic gates that evaluate two single-bit inputs, it's able to compare if A is greater than, equal to, or less than B.
 Refer to Project #1 for more details + images of the code's function.
 
+### Project #2: Coming Soon
+
 ## Hardware Repairs
 ### Project #1: Xbox 360 Deep Clean
 Model: Xbox 360 250GB (Jasper Revision)
@@ -33,7 +35,7 @@ To view the images for the restoration process, check out the folder for Project
 ## Hardware Projects
 
 ## Archived Projects:
-* **Software** -
+* **Software** - Minecraft Datapack: Custom Mob Stats (Older Version 1.0.1-2.0.1)
 * **Hardware Repairs** - 
 * **Hardware Project** - First PC Built
 * **Hardware Project** -
