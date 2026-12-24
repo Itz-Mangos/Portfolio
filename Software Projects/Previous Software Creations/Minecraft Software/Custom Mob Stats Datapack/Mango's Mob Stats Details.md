@@ -1,4 +1,4 @@
-# Mango's Mob Stats
+# Mango's Custom Mob Stats
 
 A Minecraft datapack that replaces the game's flat, one-time mob-stat buffs with a real difficulty curve: every hostile mob gets exponentially stronger the longer a world survives, twelve mobs get fully custom abilities, and the whole thing is tunable in-game through a difficulty picker with its own "Custom" mode for typing in exact numbers.
 
